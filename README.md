@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I am Paras Aggarwal 
+# Hello, I am Paras Aggarwal
 
 ### Computer Science Graduate · Product Builder
 
@@ -21,17 +21,34 @@
 
 ---
 
-### 🏆 Contribution Highlights
+### 🧩 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/Paraass">
-    <img src="https://github-profile-trophy.vercel.app/?username=Paraass&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
+**[prediction-market-contracts](https://github.com/Paraass/prediction-market-contracts)**
+Smart contracts for a decentralised prediction market.
+
+**[USDT-Approve](https://github.com/Paraass/USDT-Approve)**
+A script/dApp for handling USDT token approvals on-chain.
+
+**[Price_Comparison_Website](https://github.com/Paraass/Price_Comparison_Website)**
+A web app for comparing prices across sources.
+
+**[BikeRacingGame](https://github.com/Paraass/BikeRacingGame)**
+A browser-based bike racing game.
+
+🔗 More on [github.com/Paraass](https://github.com/Paraass)
 
 ---
 
 ### 🛠️ Tech Stack
+
+**Blockchain**
+
+<p align="left">
+  <a href="https://soliditylang.org/"><img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" /></a>
+  <a href="https://ethereum.org/"><img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum" /></a>
+  <a href="https://book.getfoundry.sh/"><img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge" alt="Foundry" /></a>
+  <a href="https://docs.ethers.org/"><img src="https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethers&logoColor=white" alt="Ethers.js" /></a>
+</p>
 
 **Languages**
 
@@ -80,22 +97,16 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🏆 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/Paraass">
-    <img src="https://github-readme-stats.vercel.app/api?username=Paraass&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165"/>
-  </a>
-  <a href="https://github.com/Paraass">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paraass&layout=compact&theme=radical&langs_count=8" alt="Top Languages" height="165"/>
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=Paraass&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paraass&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="38%"/>
 </p>
 
----
-
-### 🧩 My Work
-
-🔗 Browse my projects here: [github.com/Paraass](https://github.com/Paraass)
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Paraass&theme=radical&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 
 ---
 
