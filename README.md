@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Paras Aggarwal 👋
+# Hello, I am Paras Aggarwal 
 
-### Computer Science Graduate · Full-Stack Developer · Product Builder
+### Computer Science Graduate · Product Builder
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Building+products+end+to+end;Shipping+full-stack+web+apps;Always+learning+something+new;Down+for+almost+any+sport&font=Fira+Code&center=true&width=460&height=45&color=F7A41D&vCenter=true&size=22)](https://git.io/typing-svg)
 
@@ -13,7 +13,7 @@
 ### 👨‍💻 About Me
 
 - 🎓 Computer Science graduate, India
-- 🏗️ I love building products and features **end-to-end** — from idea to something people actually use
+- 🏗️ I love building products and features **end-to-end** - from idea to something people actually use
 - 💻 Full-stack developer, building real-world web applications for international clients
 - 🌱 Also exploring datasets, cloud, and scalable systems
 - 🧠 I love problem-solving and digging into how things work under the hood
