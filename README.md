@@ -27,7 +27,7 @@
 Smart contracts for a decentralised prediction market.
 
 **[USDT-Approve](https://github.com/Paraass/USDT-Approve)**
-A script/dApp for handling USDT token approvals on-chain.
+A script/dApp for handling USDT token approvals on-chain made for International Client.
 
 **[Price_Comparison_Website](https://github.com/Paraass/Price_Comparison_Website)**
 A web app for comparing prices across sources.
