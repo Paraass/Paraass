@@ -4,7 +4,7 @@
 
 ### Computer Science Graduate · Product Builder
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Building+products+end+to+end;Shipping+full-stack+web+apps;Always+learning+something+new;Down+for+almost+any+sport&font=Fira+Code&center=true&width=460&height=45&color=F7A41D&vCenter=true&size=22)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Building+products+end+to+end;Shipping+fullstack+web+apps;Always+learning+something+new;Down+for+almost+any+sport&font=Fira+Code&center=true&width=460&height=45&color=F7A41D&vCenter=true&size=22)](https://git.io/typing-svg)
 
 </div>
 
