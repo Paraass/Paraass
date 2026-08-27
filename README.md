@@ -125,9 +125,6 @@ A browser-based bike racing game.
   <a href="https://x.com/discodripp" title="X (Twitter)">
     <img src="https://cdn-icons-png.flaticon.com/512/5968/5968958.png" width="45" alt="X (Twitter)" />
   </a>&nbsp;&nbsp;
-  <a href="https://instagram.com/paraasass" title="Instagram">
-    <img src="https://img.icons8.com/color/48/000000/instagram-new--v1.png" width="45" alt="Instagram" />
-  </a>
 </p>
 
 <p align="center"><sub>parasaggarwal7172@gmail.com</sub></p>
