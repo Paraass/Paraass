@@ -16,7 +16,7 @@
 - 🏗️ I love building products and features **end-to-end** - from idea to something people actually use
 - 💻 Full-Stack developer, building real-world web applications for international clients
 - 🌱 Also exploring datasets, cloud, and scalable systems
-- 🧠 I love problem-solving and digging into how things work under the hood
+- 🧠 I love problem solving and digging into how things work under the hood
 - ⚽ Outside of tech, I enjoy sports and can play almost anything if given a chance
 
 ---
